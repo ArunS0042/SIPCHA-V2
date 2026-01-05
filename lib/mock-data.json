@@ -1,0 +1,312 @@
+{
+	"config": {
+		"is_game_active": false,
+		"game_paused": false,
+		"current_case_id": "case_001",
+		"start_time": 0
+	},
+	"teams": {
+		"team_01": {
+			"real_name": "Red Dragons",
+			"search_name": "red dragons",
+			"score": 85,
+			"is_logged_in": false,
+			"is_bonus_active": true,
+			"is_challenged": false,
+			"challenge_count": 0
+		},
+		"team_02": {
+			"real_name": "Blue Knights",
+			"search_name": "blue knights",
+			"score": 92,
+			"is_logged_in": false,
+			"is_bonus_active": false,
+			"is_challenged": false,
+			"challenge_count": 0
+		}
+	},
+	"cases": {
+		"case_001": {
+			"title": "Case 1: The Long Flight",
+			"questions": {
+				"q1": {
+					"text": "Specify the underlying hematologic disease of this patient. (be specific)",
+					"type": "mcq",
+					"options": [
+						"Factor V Leiden",
+						"Hemophilia A",
+						"Von Willebrand Disease",
+						"Thalassemia"
+					],
+					"alternatives": [
+						{ "text": "Factor V Leiden", "points": 50 },
+						{ "text": "Factor 5 Leiden", "points": 50 }
+					]
+				},
+				"q2": {
+					"text": "Specify the genus of the organism that likely caused the problem for which the patient came to the hospital on the previous occasion.",
+					"type": "short",
+					"alternatives": [
+						{ "text": "Streptococcus", "points": 40 },
+						{ "text": "Staphylococcus", "points": 30 }
+					]
+				},
+				"q3": {
+					"text": "Specify the parameter and its direction of change (increase/decrease) that is the cause of (1) hypoxia and (2) murmur in this patient.",
+					"type": "short",
+					"alternatives": [
+						{ "text": "V/Q mismatch increase", "points": 30 },
+						{ "text": "Pulmonary vascular resistance increase", "points": 30 }
+					]
+				},
+				"q4": {
+					"text": "Specify the location of the lesion that is responsible for severe abdominal pain in this patient, and what is causative agent?",
+					"type": "mcq",
+					"options": [
+						"Right Lower Quadrant",
+						"Epigastric",
+						"Left Upper Quadrant",
+						"Generalized"
+					],
+					"alternatives": [
+						{ "text": "Pulmonary Embolism", "points": 50 },
+						{ "text": "PE", "points": 50 }
+					]
+				},
+				"q5": {
+					"text": "What is the interpretation of the patient’s liver panel and hepatic viral serology?",
+					"type": "short",
+					"alternatives": [
+						{ "text": "Shock Liver", "points": 30 },
+						{ "text": "Ischemic Hepatitis", "points": 30 }
+					]
+				}
+			}
+		},
+		"case_002": {
+			"title": "Case 2: Epigastric Distress",
+			"questions": {
+				"q1": {
+					"text": "Based on the elevated Lipase and Amylase, what is the most likely diagnosis?",
+					"type": "mcq",
+					"options": [
+						"Acute Gastritis",
+						"Acute Pancreatitis",
+						"Cholecystitis",
+						"Peptic Ulcer"
+					],
+					"alternatives": [
+						{ "text": "Acute Pancreatitis", "points": 50 },
+						{ "text": "Pancreatitis", "points": 50 }
+					]
+				},
+				"q2": {
+					"text": "Identify the two most common causes for this condition.",
+					"type": "short",
+					"alternatives": [
+						{ "text": "Gallstones and Alcohol", "points": 40 },
+						{ "text": "Alcohol and Gallstones", "points": 40 }
+					]
+				},
+				"q3": {
+					"text": "Name the scoring system used to assess the severity of this condition on admission.",
+					"type": "short",
+					"alternatives": [
+						{ "text": "Ranson Criteria", "points": 30 },
+						{ "text": "Ranson's Criteria", "points": 30 },
+						{ "text": "APACHE II", "points": 25 }
+					]
+				},
+				"q4": {
+					"text": "What is the specific sign name for bruising around the umbilicus associated with this condition?",
+					"type": "short",
+					"alternatives": [
+						{ "text": "Cullen's Sign", "points": 50 },
+						{ "text": "Cullen Sign", "points": 50 }
+					]
+				}
+			}
+		},
+		"case_003": {
+			"title": "Case 3: The Sweet Breath",
+			"questions": {
+				"q1": {
+					"text": "Given the pH of 7.1 and Glucose of 450 mg/dL, what is the diagnosis?",
+					"type": "mcq",
+					"options": ["HHS", "DKA", "Lactic Acidosis", "Hypoglycemia"],
+					"alternatives": [
+						{ "text": "DKA", "points": 50 },
+						{ "text": "Diabetic Ketoacidosis", "points": 50 }
+					]
+				},
+				"q2": {
+					"text": "What specific electrolyte must be checked and potentially corrected before starting insulin therapy?",
+					"type": "short",
+					"alternatives": [
+						{ "text": "Potassium", "points": 40 },
+						{ "text": "K+", "points": 40 }
+					]
+				},
+				"q3": {
+					"text": "Calculate the Anion Gap if Na=135, Cl=100, HCO3=10.",
+					"type": "short",
+					"alternatives": [{ "text": "25", "points": 30 }]
+				}
+			}
+		},
+		"case_004": {
+			"title": "Case 4: Stiffness and Fever",
+			"questions": {
+				"q1": {
+					"text": "The patient presents with nuchal rigidity and photophobia. What is the suspected diagnosis?",
+					"type": "short",
+					"alternatives": [
+						{ "text": "Meningitis", "points": 50 },
+						{ "text": "Bacterial Meningitis", "points": 50 }
+					]
+				},
+				"q2": {
+					"text": "Which diagnostic procedure is contraindicated if there are signs of raised intracranial pressure?",
+					"type": "short",
+					"alternatives": [
+						{ "text": "Lumbar Puncture", "points": 40 },
+						{ "text": "LP", "points": 40 }
+					]
+				},
+				"q3": {
+					"text": "Identify the empiric antibiotic regimen for a 25-year-old with this condition.",
+					"type": "mcq",
+					"options": [
+						"Ceftriaxone + Vancomycin",
+						"Amoxicillin alone",
+						"Azithromycin",
+						"Doxycycline"
+					],
+					"alternatives": [{ "text": "Ceftriaxone + Vancomycin", "points": 30 }]
+				},
+				"q4": {
+					"text": "What is the name of the rash commonly associated with this condition?",
+					"type": "short",
+					"alternatives": [
+						{ "text": "Petechial Rash", "points": 50 },
+						{ "text": "Purpuric Rash", "points": 40 }
+					]
+				},
+				"q5": {
+					"text": "After birth for 30 minutes, if this newborn had been left untreated, state the following parameters in this newborn at this moment whether it was increased or decreased or unchanged, compared to the normal healthy newborn.",
+					"type": "multi-part",
+					"subQuestions": {
+						"5_1": {
+							"label": "5.1) Respiratory rate",
+							"type": "short",
+							"alternatives": [
+								{ "text": "Increased", "points": 15 },
+								{ "text": "Increase", "points": 15 }
+							]
+						},
+						"5_2": {
+							"label": "5.2) Oxygen saturation",
+							"type": "short",
+							"alternatives": [
+								{ "text": "Decreased", "points": 15 },
+								{ "text": "Decrease", "points": 15 }
+							]
+						},
+						"5_3": {
+							"label": "5.3) Heart rate",
+							"type": "short",
+							"alternatives": [
+								{ "text": "Increased", "points": 15 },
+								{ "text": "Increase", "points": 15 }
+							]
+						},
+						"5_4": {
+							"label": "5.4) Right ventricular pressure",
+							"type": "short",
+							"alternatives": [
+								{ "text": "Increased", "points": 15 },
+								{ "text": "Increase", "points": 15 }
+							]
+						}
+					}
+				}
+			}
+		}
+	},
+	"secureClues": {
+		"case_001": {
+			"1": {
+				"label": "Initial Vitals",
+				"content": "BP 90/60, HR 110, RR 28, SpO2 88% on RA. Patient is clutching chest.",
+				"image": null
+			},
+			"2": {
+				"label": "ECG",
+				"content": "ECG shows Sinus Tachycardia with S1Q3T3 pattern.",
+				"image": "/images/cases/case_001/ecg_s1q3t3.jpg"
+			},
+			"3": {
+				"label": "Imaging",
+				"content": "CT Angio shows filling defect in main pulmonary artery.",
+				"image": "/images/cases/case_001/ct_angio_pe.jpg"
+			},
+			"4": {
+				"label": "History Update",
+				"content": "Patient returned from a 14-hour flight yesterday. History of DVT.",
+				"image": null
+			}
+		},
+		"case_002": {
+			"1": {
+				"label": "Physical Exam",
+				"content": "Patient has severe epigastric tenderness radiating to the back.",
+				"image": "/images/cases/case_002/abdominal_tenderness.jpg"
+			},
+			"2": {
+				"label": "Lab Results",
+				"content": "Lipase: >3000 U/L. Amylase: 1200 U/L. WBC: 16,000.",
+				"image": "/images/cases/case_002/lab_report.jpg"
+			},
+			"3": {
+				"label": "CT Scan",
+				"content": "CT Abdomen shows peripancreatic stranding and fluid collection.",
+				"image": "/images/cases/case_002/ct_pancreas.jpg"
+			}
+		},
+		"case_003": {
+			"1": {
+				"label": "Breath Smell",
+				"content": "Patient's breath has a distinct fruity odor.",
+				"image": null
+			},
+			"2": {
+				"label": "Urinalysis",
+				"content": "Urine dipstick is positive for Ketones (4+) and Glucose.",
+				"image": "/images/cases/case_003/urine_dipstick.jpg"
+			},
+			"3": {
+				"label": "ABG",
+				"content": "pH: 7.15, pCO2: 20, HCO3: 12.",
+				"image": null
+			}
+		},
+		"case_004": {
+			"1": {
+				"label": "Physical Sign",
+				"content": "Positive Kernig's and Brudzinski's signs.",
+				"image": "/images/cases/case_004/kernig_sign.jpg"
+			},
+			"2": {
+				"label": "CSF Analysis",
+				"content": "Cloudy appearance. High protein, Low glucose, High neutrophils.",
+				"image": "/images/cases/case_004/csf_tubes.jpg"
+			},
+			"3": {
+				"label": "Skin Exam",
+				"content": "Petechial rash observed on the trunk and legs.",
+				"image": "/images/cases/case_004/petechial_rash.jpg"
+			}
+		}
+	},
+	"submissions": {}
+}
